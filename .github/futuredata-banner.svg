@@ -3,6 +3,8 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .mark { animation: lift 6s ease-in-out infinite; }
+      .pixels { animation: scatter 6s ease-in-out infinite; }
+      @keyframes scatter { 0%, 44%, 100% { transform:translate(0,0); } 22% { transform:translate(-14px,8px); } }
       @keyframes lift { 0%, 38%, 100% { transform: translateY(0); } 19% { transform: translateY(-4px); } }
     }
   </style>
@@ -10,7 +12,7 @@
     <g transform="translate(18 16) scale(.575)">
       <g fill="#f60000">
         <path d="M5 4H99a124 124 0 0 1 0 248H59v-37h15q10 0 10-10v-7h15a70 70 0 0 0 0-140H54q-7 0-9 6H37v5h8v7h-6v6h6v10h-5v6h5v15h-7v-6h-6v9h-6v-8H14v-7H5V4Z"/>
-        <path d="M45 119v44H26v-9h-5v-10h9v-6h9v-8h-5v-11zM30 169h10v10H30zm9 13h6v7h-6zM5 115h8v8H5zm13 5h5v5h-5zM6 139h9v10H6zm7 21h8v8h-8zm5 20h9v10h-9zM6 218h9v9H6z"/>
+        <path class="pixels" d="M45 119v44H26v-9h-5v-10h9v-6h9v-8h-5v-11zM30 169h10v10H30zm9 13h6v7h-6zM5 115h8v8H5zm13 5h5v5h-5zM6 139h9v10H6zm7 21h8v8h-8zm5 20h9v10h-9zM6 218h9v9H6z"/>
       </g>
       <path fill="#00344e" d="M55 58h101q7 0 7 7v15q0 7-7 7H80v34h67q7 0 7 7v14q0 7-7 7H80v56q0 7-7 7H55q-7 0-7-7V65q0-7 7-7Z"/>
       <path fill="#fff" d="M26 52h7v7h-7zm-7 20h6v6h-6zm-7 10h7v7h-7zm14 1h5v5h-5zm8 7h5v5h-5zM14 96h6v6h-6zm12 2h6v6h-6zm26 26h6v6h-6zm0 25h7v7h-7zm0 17h6v6h-6zm0 24h7v7h-7zm12 8h6v6h-6z"/>
